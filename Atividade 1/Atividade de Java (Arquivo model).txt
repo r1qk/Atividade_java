@@ -1,0 +1,13 @@
+// Atividade de Java (Arquivo model -> package: br.com.fiapatividade.model)
+package br.com.fiapatividade.model; 
+
+//Classe
+public class Cachorro {
+    
+    // Atributos
+    
+    public String nome;
+    public int idade;
+    public double peso;
+    
+}

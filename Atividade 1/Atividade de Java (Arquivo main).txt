@@ -1,0 +1,37 @@
+// Atividade de Java (Arquivo MAIN -> package: br.com.fiapatividade.main)
+package br.com.fiapatividade.main;
+
+// Importamos a classe Passageiro para que o sistema a reconheça
+import br.com.fiapatividade.model.Cachorro;
+
+public class SistemaPrincipal {
+
+    public static void main(String[] args) {
+        // Criando o primeiro cachorro (Objeto 1)
+        Cachorro cachorro1 = new Cachorro();
+        cachorro1.nome = "Mike";
+        cachorro1.idade = 10;
+        cachorro1.peso = 15.0
+
+        // Criando o segundo cachorro (Objeto 2)
+        Cachorro cachorro2 = new Cachorro();
+        cachorro1.nome = "Bob";
+        cachorro1.idade = 12;
+        cachorro1.peso = 13.0
+
+        // Exibindo os dados no Console
+        System.out.println("--- Exibindo cachorros ---");
+        System.out.println("Cachorro: " + cachorro1.nome + " | Idade: " + cachorro1.idade + " | Peso: " + cachorro1.peso);
+        System.out.println("Cachorro: " + cachorro2.nome + " | Idade: " + cachorro2.idade + " | Peso: " + cachorro2.peso);
+        
+        // Teste mental: Se eu mudar o nome do cachorro1, o cachorro2 muda
+        /*
+        Se mudar o nome do cachorro1, o nome do cachorro2 não muda. Apesar de serem
+        da mesma classe, são objetos diferentes, então seus atributos também são individuais para cada 	objeto.
+        */
+    }
+}
+
+
+
+
